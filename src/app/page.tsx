@@ -54,7 +54,7 @@ export default function LandingPage() {
             { text: "Learn Our Story", href: "#about" }
           ]}
           buttonAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/light-brown-beige-pants-arrangement_52683-135676.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/light-brown-beige-pants-arrangement_23-2148576692.jpg?_wi=1"
           imageAlt="Sustainable fashion collection showcase"
           showBlur={true}
           showDimOverlay={false}
@@ -87,13 +87,13 @@ export default function LandingPage() {
           buttonAnimation="slide-up"
           products={[
             {
-              id: "tee-natural",              name: "Essential Organic Tee",              price: "$68",              variant: "Natural White",              imageSrc: "http://img.b2bpic.net/free-photo/still-life-spring-wardrobe-switch_23-2150478954.jpg",              imageAlt: "Organic cotton t-shirt"
+              id: "tee-natural",              name: "Essential Organic Tee",              price: "$68",              variant: "Natural White",              imageSrc: "http://img.b2bpic.net/free-photo/still-life-spring-wardrobe-switch_23-2150478954.jpg?_wi=1",              imageAlt: "Organic cotton t-shirt"
             },
             {
-              id: "linen-pants",              name: "Relaxed Linen Pants",              price: "$129",              variant: "Sage Green",              imageSrc: "http://img.b2bpic.net/free-photo/flat-lay-pigments-made-with-natural-ingredients-arrangement_23-2148734236.jpg",              imageAlt: "Sustainable linen trousers"
+              id: "linen-pants",              name: "Relaxed Linen Pants",              price: "$129",              variant: "Sage Green",              imageSrc: "http://img.b2bpic.net/free-photo/flat-lay-pigments-made-with-natural-ingredients-arrangement_23-2148734236.jpg?_wi=1",              imageAlt: "Sustainable linen trousers"
             },
             {
-              id: "denim-jacket",              name: "Heritage Denim Jacket",              price: "$189",              variant: "Indigo",              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-young-female-wearing-jumpsuit_23-2148880223.jpg",              imageAlt: "Ethical denim jacket"
+              id: "denim-jacket",              name: "Heritage Denim Jacket",              price: "$189",              variant: "Indigo",              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-young-female-wearing-jumpsuit_23-2148880223.jpg?_wi=1",              imageAlt: "Ethical denim jacket"
             }
           ]}
           gridVariant="three-columns-all-equal-width"
@@ -144,16 +144,16 @@ export default function LandingPage() {
         <TestimonialCardTwelve
           testimonials={[
             {
-              id: "1",              name: "Sarah Johnson",              imageSrc: "http://img.b2bpic.net/free-photo/businessman-smiling-looking-camera_23-2148112827.jpg",              imageAlt: "Sarah Johnson testimonial"
+              id: "1",              name: "Sarah Johnson",              imageSrc: "http://img.b2bpic.net/free-photo/businessman-smiling-looking-camera_23-2148112827.jpg?_wi=1",              imageAlt: "Sarah Johnson testimonial"
             },
             {
-              id: "2",              name: "Michael Chen",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-outdoors-business-man-smiles_23-2148763856.jpg",              imageAlt: "Michael Chen testimonial"
+              id: "2",              name: "Michael Chen",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-outdoors-business-man-smiles_23-2148763856.jpg?_wi=1",              imageAlt: "Michael Chen testimonial"
             },
             {
-              id: "3",              name: "Emma Rodriguez",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-adult-male-posing_23-2148729642.jpg",              imageAlt: "Emma Rodriguez testimonial"
+              id: "3",              name: "Emma Rodriguez",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-adult-male-posing_23-2148729642.jpg?_wi=1",              imageAlt: "Emma Rodriguez testimonial"
             },
             {
-              id: "4",              name: "David Kim",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-successful-businesswoman-suit-cross-arms-chest-smile-look-confident_1258-194088.jpg",              imageAlt: "David Kim testimonial"
+              id: "4",              name: "David Kim",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-successful-businesswoman-suit-cross-arms-chest-smile-look-confident_1258-194088.jpg?_wi=1",              imageAlt: "David Kim testimonial"
             }
           ]}
           cardTitle="Loved by Conscious Consumers"
@@ -172,7 +172,7 @@ export default function LandingPage() {
             "Patagonia",            "Everlane",            "Reformation",            "Veja",            "Allbirds",            "Organic Basics",            "Girlfriend Collective"
           ]}
           logos={[
-            "http://img.b2bpic.net/free-photo/ecological-toothbrushes-grass_23-2148576692.jpg",            "http://img.b2bpic.net/free-vector/outlet-badge-collection_23-2148057505.jpg",            "http://img.b2bpic.net/free-vector/monochrome-ecology-stickers-collection_23-2150125941.jpg",            "http://img.b2bpic.net/free-vector/logotype_23-2148144447.jpg",            "http://img.b2bpic.net/free-photo/opened-luggage-with-clothes-folded-shoes_23-2148927409.jpg",            "http://img.b2bpic.net/free-vector/hand-drawn-fashion-boutique-template_23-2150728912.jpg",            "http://img.b2bpic.net/free-vector/bpa-free-label-green-flat-style_1017-19664.jpg"
+            "http://img.b2bpic.net/free-photo/ecological-toothbrushes-grass_23-2148576692.jpg?_wi=1",            "http://img.b2bpic.net/free-vector/outlet-badge-collection_23-2148057505.jpg?_wi=1",            "http://img.b2bpic.net/free-vector/monochrome-ecology-stickers-collection_23-2150125941.jpg?_wi=1",            "http://img.b2bpic.net/free-vector/logotype_23-2148144447.jpg?_wi=1",            "http://img.b2bpic.net/free-photo/opened-luggage-with-clothes-folded-shoes_23-2148927409.jpg?_wi=1",            "http://img.b2bpic.net/free-vector/hand-drawn-fashion-boutique-template_23-2150728912.jpg?_wi=1",            "http://img.b2bpic.net/free-vector/bpa-free-label-green-flat-style_1017-19664.jpg?_wi=1"
           ]}
           textboxLayout="default"
           useInvertedBackground={false}
@@ -216,7 +216,7 @@ export default function LandingPage() {
 
       <div id="footer" data-section="footer">
         <FooterMedia
-          imageSrc="http://img.b2bpic.net/free-photo/detail-orange-leaf_23-2148211844.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/detail-orange-leaf_23-2148211844.jpg?_wi=1"
           imageAlt="ELEVATE sustainable clothing production"
           columns={[
             {
