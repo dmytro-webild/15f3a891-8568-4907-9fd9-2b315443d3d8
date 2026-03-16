@@ -133,7 +133,7 @@ export default function LandingPage() {
             { id: "waste", value: "95%", description: "Waste Diverted" },
             { id: "community", value: "500+", description: "Artisans Supported" }
           ]}
-          gridVariant="four-items-2x2-equal-grid"
+          gridVariant="bento-grid"
           animationType="slide-up"
           textboxLayout="default"
           useInvertedBackground={false}
